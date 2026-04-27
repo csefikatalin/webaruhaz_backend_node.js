@@ -1,5 +1,8 @@
 # Backend készítése Webáruházhoz
 
+
+A feladat egy Restfull alkalmazás elkészítése, amihez a frontend készen van. A backendet node.js-sel szeretném megírni, az MVC elvek szem előtt tartásával. Vezess végig lépésről lépésre a folyamaton, mintha egy kezdő programozónak magyaráznád. Szükség lesz egy adatbázis kapcsolati fájlra, egy TermekModell-re, ami közvetlenül az adatbázisból kérezi le az adatokat SQL segítségével, egy TermekContorller-re, ami a végpontok és a modell között teremti meg a kapcsolatot. Kell egy roote-kat tartalamazó fájl.
+
 Express szervert használnuk. 
 
 ## Az adatbázis
